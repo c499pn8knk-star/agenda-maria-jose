@@ -1,0 +1,9 @@
+{
+  "name": "agenda-maria-jose",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agenda académica personal de María José",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
